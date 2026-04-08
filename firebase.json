@@ -1,0 +1,35 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "serwi-app",
+          "appId": "1:909769706536:android:d216d0860e738381f2b91d",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "serwi-app",
+          "configurations": {
+            "android": "1:909769706536:android:d216d0860e738381f2b91d"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "public",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "/order",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
