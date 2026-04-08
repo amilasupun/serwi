@@ -1,7 +1,4 @@
-import 'package:flutter/material.dart';
-import 'package:mobile_scanner/mobile_scanner.dart';
-import '../app_theme.dart';
-
+import 'package:flutter/material.dart'// QR Scanner Screen - Lekam Hasaranga (10967152)
 class QrScannerScreen extends StatefulWidget {
   const QrScannerScreen({super.key});
 
