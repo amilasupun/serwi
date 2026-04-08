@@ -1,3 +1,6 @@
+// Menu Item Model - Mahamalage Perera (10968730)
+
+
 class MenuItem {
   final String id;
   final String category;
